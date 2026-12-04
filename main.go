@@ -38,6 +38,24 @@ func initialModel() Model {
 				VX: 0,
 				VY: 0,
 			},
+			{
+				X:  12,
+				Y:  3,
+				VX: 0,
+				VY: 0,
+			},
+            {
+				X:  12,
+				Y:  1,
+				VX: 0,
+				VY: 0,
+			},
+			{
+				X:  14,
+				Y:  7,
+				VX: 0,
+				VY: 0,
+			},
 		},
 	}
 }
